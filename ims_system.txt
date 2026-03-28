@@ -1,0 +1,1 @@
+2026-03-28 15:29:10 | ERROR | [db_util] : Database Error: no such table: product | Query: SELECT * FROM product | Params: ()
